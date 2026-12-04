@@ -1,0 +1,8 @@
+{
+  "/infos-pratiques/page": "app/infos-pratiques/page.js",
+  "/inscription/page": "app/inscription/page.js",
+  "/intervenants/page": "app/intervenants/page.js",
+  "/manifest.webmanifest/route": "app/manifest.webmanifest/route.js",
+  "/page": "app/page.js",
+  "/programme/page": "app/programme/page.js"
+}

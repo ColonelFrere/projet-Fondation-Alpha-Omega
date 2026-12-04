@@ -1,0 +1,5 @@
+(globalThis["TURBOPACK_CHUNK_LISTS"] || (globalThis["TURBOPACK_CHUNK_LISTS"] = [])).push({
+    script: typeof document === "object" ? document.currentScript : undefined,
+    chunks: ["static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_1mojsayzyj2p6._.js","static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_0r-eefh5-p142._.js","static/chunks/0q8u_next_dist_compiled_react-dom_cjs_react-dom-client_development_0b3xp_cd6uvwb.js","static/chunks/0q8u_next_dist_compiled_react-dom_cjs_react-dom_development_0e5_pyeqybcp1.js","static/chunks/0q8u_next_dist_compiled_react-dom_1e45eskbv7wx7._.js","static/chunks/0q8u_next_dist_compiled_react-server-dom-turbopack_03ws3ml4i2obo._.js","static/chunks/0q8u_next_dist_compiled_next-devtools_index_09sse51v3gdug.js","static/chunks/0q8u_next_dist_compiled_08v07r32i3-zg._.js","static/chunks/0q8u_next_dist_client_1gygizas77_18._.js","static/chunks/0q8u_next_dist_1-t396zynbzm1._.js","static/chunks/0iwu_@swc_helpers_cjs_1y2v0pmaqk1x8._.js","static/chunks/0oq1_forum_alphaomega_2027_windows_nextjs_space_instrumentation-client_1ok3dybfbcf9e.js"],
+    source: "entry"
+});

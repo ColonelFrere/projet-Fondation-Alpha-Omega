@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === PALETTE ALPHAOMEGA — Brandbook V1.2, p.12-14 — modifiable en un seul endroit ===
+   Mode clair  : combinaison n°4, Dominante #5219AD + Secondaire #FFF5DE,
+                 texte long en noir sur cartes blanches.
+   Mode sombre : 8e combinaison, Noir #000000 + Blanc #FFFFFF uniquement.
+   Aucune autre teinte (pas de gris, pas de dégradé). Valeurs HSL = conversion des hex.
+
+   Contrastes mesurés (WCAG 2.2) :
+     #5219AD / #FFFFFF  9,99:1 (AAA)
+     #5219AD / #FFF5DE  9,22:1 (AAA)
+     #000000 / #FFF5DE 19,37:1 (AAA)
+     #000000 / #FFFFFF 21:1    (AAA)
+
+   Exception fonctionnelle (mode clair) : erreurs en #991859 (combinaison n°7),
+   toujours doublées d'un texte explicite.
+*/
+
+@layer base {
+  :root {
+    /* Thème clair : combinaison n°4, fond #FFF5DE, cartes blanches, texte noir, accents #5219AD */
+    --background: 41.8 100% 93.5%;     /* #FFF5DE secondaire */
+    --foreground: 0 0% 0%;             /* #000000 */
+
+    --card: 0 0% 100%;                 /* #FFFFFF */
+    --card-foreground: 0 0% 0%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 263.1 74.7% 38.8%;      /* #5219AD dominante */
+    --primary-foreground: 0 0% 100%;   /* #FFFFFF (9,99:1) */
+
+    --secondary: 41.8 100% 93.5%;      /* #FFF5DE */
+    --secondary-foreground: 263.1 74.7% 38.8%; /* #5219AD (9,22:1) */
+
+    --muted: 41.8 100% 93.5%;
+    --muted-foreground: 0 0% 0%;
+
+    --accent: 41.8 100% 93.5%;
+    --accent-foreground: 263.1 74.7% 38.8%;
+
+    --destructive: 329.8 72.9% 34.7%;  /* #991859 (combinaison n°7, 7,99:1 sur blanc) */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 41.8 100% 93.5%;         /* #FFF5DE (séparateurs décoratifs) */
+    --input: 263.1 74.7% 38.8%;        /* #5219AD : bord des champs */
+    --ring: 263.1 74.7% 38.8%;
+
+    /* Bloc de mise en avant */
+    --dominant: 263.1 74.7% 38.8%;     /* #5219AD */
+    --dominant-foreground: 0 0% 100%;  /* #FFFFFF */
+
+    --radius: 0.625rem;
+    --radius-sm: calc(0.625rem - 4px);
+    --radius-lg: calc(0.625rem + 4px);
+    --radius-full: 9999px;
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 64px;
+
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.04);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.04);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+
+    --duration-fast: 150ms;
+    --duration-normal: 250ms;
+    --duration-slow: 350ms;
+
+    /* Graphiques : dominante de la combinaison */
+    --chart-1: 263.1 74.7% 38.8%;      /* #5219AD */
+    --chart-2: 263.1 74.7% 38.8%;
+    --chart-3: 263.1 74.7% 38.8%;
+    --chart-4: 263.1 74.7% 38.8%;
+    --chart-5: 0 0% 0%;
+  }
+
+  .dark {
+    /* Thème sombre : 8e combinaison du brandbook, noir #000000 + blanc #FFFFFF uniquement (21:1, AAA).
+       Mise en avant par inversion (surface blanche, texte noir). */
+    --background: 0 0% 0%;             /* #000000 */
+    --foreground: 0 0% 100%;           /* #FFFFFF */
+
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 0% 100%;              /* #FFFFFF : titres, liens, boutons */
+    --primary-foreground: 0 0% 0%;     /* #000000 */
+
+    --secondary: 0 0% 100%;
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 0 0% 0%;
+    --muted-foreground: 0 0% 100%;
+
+    --accent: 0 0% 100%;               /* survol : inversion blanc/noir */
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 0% 100%;          /* erreurs : toujours doublées d'un texte explicite */
+    --destructive-foreground: 0 0% 0%;
+
+    --border: 0 0% 100%;               /* #FFFFFF */
+    --input: 0 0% 100%;
+    --ring: 0 0% 100%;
+
+    --dominant: 0 0% 100%;             /* bloc mis en avant : blanc */
+    --dominant-foreground: 0 0% 0%;    /* texte noir */
+
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+
+    --chart-1: 0 0% 100%;
+    --chart-2: 0 0% 100%;
+    --chart-3: 0 0% 100%;
+    --chart-4: 0 0% 100%;
+    --chart-5: 0 0% 100%;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Brandbook p.12 : une couleur dominante pour les titres (texte courant en noir) */
+  h1, h2, h3 {
+    color: hsl(var(--primary));
+  }
+  .brand-block h1, .brand-block h2, .brand-block h3 {
+    color: inherit;
+  }
+
+  ::selection {
+    background-color: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+  }
+
+  /* Focus visible — accessibilité clavier */
+  :focus-visible {
+    outline: 3px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+
+  /* Scrollbar subtile */
+  * { scrollbar-width: thin; scrollbar-color: transparent transparent; }
+  *:hover { scrollbar-color: hsl(var(--border)) transparent; }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background-color: transparent; }
+  ::-webkit-scrollbar-thumb { background-color: transparent; border-radius: 9999px; }
+  :hover::-webkit-scrollbar-thumb { background-color: hsl(var(--border)); }
+}
+
+@layer utilities {
+  .scrollbar-none::-webkit-scrollbar { display: none; }
+  .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
+
+  /* Héro : aplat de la couleur de fond (pas de dégradé hors charte) */
+  .hero-gradient {
+    background-color: hsl(var(--background));
+  }
+
+  /* Bloc de mise en avant : #5219AD + blanc en clair, blanc + noir en sombre */
+  .brand-block {
+    background-color: hsl(var(--dominant));
+    color: hsl(var(--dominant-foreground));
+  }
+  .brand-block :focus-visible {
+    outline-color: hsl(var(--dominant-foreground));
+  }
+}

@@ -1,0 +1,19 @@
+LANCER LE SITE SUR WINDOWS (PowerShell)
+========================================
+
+1. Ouvre PowerShell DANS ce dossier (celui qui contient package.json) :
+   dans l'Explorateur, tape  powershell  dans la barre d'adresse puis Entrée.
+
+2. Crée ton fichier de configuration (seulement si tu n'as pas déjà de .env) :
+   Copy-Item .env.example .env
+   Puis ouvre .env et remplace DATABASE_URL par l'adresse de ta base de données.
+
+3. Lance ces commandes, une par une :
+   npm install
+   npx prisma generate
+   npm run dev
+
+4. Ouvre http://localhost:3000
+
+Important : n'écris PAS "npx prisma" avant que "npm install" ait réussi,
+sinon npx télécharge une autre version de Prisma (la 7) qui ne marche pas avec ce projet.
